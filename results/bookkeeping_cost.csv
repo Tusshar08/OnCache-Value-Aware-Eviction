@@ -1,0 +1,8 @@
+program,median_ns_per_run,min,max,trials,repeat
+lru-lookup,16,16,18,7,1000000
+hash-lookup,17,15,18,7,1000000
+hash-bookkeeping,30,28,33,7,1000000
+lru-bookkeeping,31,29,35,7,1000000
+bookkeeping_per_lookup_hash,13,,,,
+bookkeeping_per_lookup_lru,15,,,,
+v4_minus_lru_lookup_per_packet,42,,,,

@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Office lock files
+~$*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Personal notes
+PROJECT_NOTES.pdf
+
+# Reports and slides, kept locally
+report/
+analysis/build_final_deck.py

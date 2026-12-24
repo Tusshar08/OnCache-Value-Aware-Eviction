@@ -1,0 +1,3 @@
+# Simulator, tests and kernel validation: Python 3.10+ standard library only.
+# The package below is only needed to rebuild the figures.
+matplotlib>=3.8        # analysis/make_figures.py
